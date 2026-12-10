@@ -1,82 +1,10 @@
 {
   "dealership": "Castlegar Hyundai",
-  "generated_at": "2026-11-18T19:45:20",
+  "generated_at": "2026-12-10T12:39:45",
   "vehicle_count": 58,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "Used2017 Hyundai Elantra GLfor sale in Castlegar, BC",
-      "vin": "KMHD84LFXHU242926",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/da946cc0f8d1.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2018 Hyundai Elantra GLfor sale in Castlegar, BC",
-      "vin": "KMHD84LF2JU515895",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/1ce5ccf36ad0.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2019 Jeep Grand Cherokee Overlandfor sale in Castlegar, BC",
-      "vin": "1C4RJFCG4KC634350",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/b32c1dd82259.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2024 Hyundai Elantra Preferredfor sale in Castlegar, BC",
-      "vin": "KMHLM4DG1RU739069",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/1bd943438f6d.html",
-      "condition": "used",
-      "price": 21990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2024 Hyundai Kona Preferredfor sale in Castlegar, BC",
-      "vin": "KM8HCCAB6RU092132",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/df1ba4185225.html",
-      "condition": "used"
-    },
-    {
-      "name": "Certified Pre-Owned2024 Hyundai Santa Cruz Ultimatefor sale in Castlegar, BC",
-      "vin": "5NTJEDDF3RH113809",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/1dcab3ebc272.html",
-      "condition": "used",
-      "price": 39590.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2024 Kia Sportage X-Linefor sale in Castlegar, BC",
-      "vin": "KNDPUCDFXR7270652",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/ba5a0f1b1513.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2024 Toyota Corolla Cross Lfor sale in Castlegar, BC",
-      "vin": "7MUAAABG7RV094007",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/6338a9996e77.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2025 Hyundai Kona Electric Preferred w/Trend Packagefor sale in Castlegar, BC",
-      "vin": "KM8HD3A69SU026373",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/e1fd6cdab9c1.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2025 Hyundai Kona N Line Ultimatefor sale in Castlegar, BC",
-      "vin": "KM8HECA38SU193147",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/8a5fe389a7c1.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2026 Toyota Tundra Platinum Hybridfor sale in Castlegar, BC",
-      "vin": "5TFNC5DB2TX124417",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/a9710b380eaf.html",
-      "condition": "used",
-      "price": 77990.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "New2026 Hyundai Elantra Preferredfor sale in Castlegar, BC serving Grand Forks",
       "vin": "KMHLM4DG9TU129041",
@@ -406,6 +334,127 @@
       "vin": "KMHRC8A38VU507035",
       "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/61839b19da13.html",
       "condition": "new"
+    },
+    {
+      "name": "2019 Jeep Grand Cherokee Overland",
+      "vin": "1C4RJFCG4KC634350",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/b32c1dd82259.html",
+      "year": 2019,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 27499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Kia Sedona LX+",
+      "vin": "KNDMB5C19K6482190",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/6bf2f7859bcf.html",
+      "year": 2019,
+      "make": "Kia",
+      "model": "Sedona LX+",
+      "condition": "used",
+      "price": 15999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Ford Bronco Sport Big Bend",
+      "vin": "3FMCR9B62PRD29409",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/4581b4dd5242.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "used",
+      "price": 26490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 GMC Sierra 1500 Elevation",
+      "vin": "3GTUUCED0PG303658",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/7ad10abaef25.html",
+      "year": 2023,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 46980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Hyundai Elantra Preferred",
+      "vin": "KMHLM4DG1RU739069",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/1bd943438f6d.html",
+      "year": 2024,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "used",
+      "price": 20490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Hyundai Kona Preferred",
+      "vin": "KM8HCCAB6RU092132",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/df1ba4185225.html",
+      "year": 2024,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "used",
+      "price": 27499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Hyundai Santa Cruz Ultimate",
+      "vin": "5NTJEDDF3RH113809",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/1dcab3ebc272.html",
+      "year": 2024,
+      "make": "Hyundai",
+      "model": "Santa Cruz",
+      "condition": "used",
+      "price": 38999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Kia Sportage X-Line",
+      "vin": "KNDPUCDFXR7270652",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/ba5a0f1b1513.html",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 28999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Corolla Cross L",
+      "vin": "7MUAAABG7RV094007",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/6338a9996e77.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "used",
+      "price": 28998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai Kona Electric Preferred w/Trend Package",
+      "vin": "KM8HD3A69SU026373",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/e1fd6cdab9c1.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "used",
+      "price": 36399.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Tundra Platinum Hybrid",
+      "vin": "5TFNC5DB2TX124417",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/a9710b380eaf.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tundra",
+      "condition": "used",
+      "price": 76490.0,
+      "price_currency": "CAD"
     }
   ]
 }
