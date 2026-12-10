@@ -1,7 +1,7 @@
 {
   "dealership": "Castlegar Hyundai",
-  "generated_at": "2026-12-10T12:39:45",
-  "vehicle_count": 58,
+  "generated_at": "2026-12-10T12:47:30",
+  "vehicle_count": 59,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -54,12 +54,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2026 Hyundai Elantra Preferredfor sale in Castlegar, BC serving Creston",
-      "vin": "KMHLM4DGXTU298985",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/7c8ee82c76e1.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026 Hyundai Palisade Ultimate Calligraphyfor sale in Castlegar, BC",
       "vin": "KM8RMES28TU126137",
       "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/6bb4d5e3e72a.html",
@@ -108,30 +102,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2026 Hyundai Tucson Hybrid Ultimatefor sale in Castlegar, BC serving Creston",
-      "vin": "KM8JCDD11TU533540",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/b88eaea6d361.html",
-      "condition": "new",
-      "price": 49849.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2026 Hyundai Tucson Hybrid Ultimatefor sale in Castlegar, BC",
-      "vin": "KM8JCDD16TU533842",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/4adf59037276.html",
-      "condition": "new",
-      "price": 49849.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2026 Hyundai Tucson Hybrid Ultimatefor sale in Castlegar, BC serving Nelson",
-      "vin": "KM8JCDD14TU533726",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/4ed48dc16752.html",
-      "condition": "new",
-      "price": 49849.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New2026 Hyundai Tucson Preferredfor sale in Castlegar, BC serving Rossland",
       "vin": "KM8JBCDEXTU491739",
       "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/17e7a8dafdfb.html",
@@ -143,26 +113,6 @@
       "name": "New2026 Hyundai Tucson Preferredfor sale in Castlegar, BC",
       "vin": "KM8JBCDE4TU501178",
       "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/cdc91ccfa55d.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026 Hyundai Tucson Preferredfor sale in Castlegar, BC serving Rossland",
-      "vin": "KM8JCCDE7TU496409",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/e3e63ee23a47.html",
-      "condition": "new",
-      "price": 40749.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2026 Hyundai Tucson Preferredfor sale in Castlegar, BC serving Grand Forks",
-      "vin": "KM8JCCDE3TU498478",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/ce518acfbca8.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026 Hyundai Tucson Preferredfor sale in Castlegar, BC serving Trail",
-      "vin": "KM8JCCDE7TU498435",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/ea1d6a92d7ce.html",
       "condition": "new"
     },
     {
@@ -182,14 +132,6 @@
       "vin": "KM8KNDDCXVU429079",
       "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/0eb42bed911b.html",
       "condition": "new"
-    },
-    {
-      "name": "New2027 Hyundai Kona Electric Preferredfor sale in Castlegar, BC",
-      "vin": "KM8HD3A63VU048678",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/636c323a6884.html",
-      "condition": "new",
-      "price": 42485.0,
-      "price_currency": "CAD"
     },
     {
       "name": "New2027 Hyundai Kona Electric Preferredfor sale in Castlegar, BC",
@@ -266,42 +208,10 @@
       "condition": "new"
     },
     {
-      "name": "New2027 Hyundai Kona Preferredfor sale in Castlegar, BC",
-      "vin": "KM8HBCAB4VU526965",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/55aaf31a05a3.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027 Hyundai Kona Luxuryfor sale in Castlegar, BC serving Rossland",
-      "vin": "KM8HBCAB9VU532843",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/1bf2559bf724.html",
-      "condition": "new"
-    },
-    {
       "name": "New2027 Hyundai Kona Preferredfor sale in Castlegar, BC serving Creston",
       "vin": "KM8HBCAB6VU526546",
       "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/02f3b5df1c97.html",
       "condition": "new"
-    },
-    {
-      "name": "New2027 Hyundai Kona Preferredfor sale in Castlegar, BC serving Rossland",
-      "vin": "KM8HBCAB5VU534475",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/60f3c64c7206.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027 Hyundai Kona Luxuryfor sale in Castlegar, BC serving Nelson",
-      "vin": "KM8HBCAB6VU535196",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/e80b7ce9e3f8.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027 Hyundai Palisade Hybrid Luxuryfor sale in Castlegar, BC serving Grand Forks",
-      "vin": "KM8RKESA4VU126698",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/e3e199bd1a95.html",
-      "condition": "new",
-      "price": 64099.0,
-      "price_currency": "CAD"
     },
     {
       "name": "New2027 Hyundai Palisade Hybrid Ultimate Calligraphy Nightfor sale in Castlegar, BC serving Nelson",
@@ -313,20 +223,6 @@
       "name": "New2027 Hyundai Palisade Hybrid Ultimate Calligraphyfor sale in Castlegar, BC serving Grand Forks",
       "vin": "KM8RMESA8VU152649",
       "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/60ff9707f273.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027 Hyundai Santa Fe Hybrid Preferredfor sale in Castlegar, BC",
-      "vin": "KM8P3DG10VU219368",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/8c9b027521fa.html",
-      "condition": "new",
-      "price": 54159.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2027 Hyundai Santa Fe Hybrid Ultimate Calligraphyfor sale in Castlegar, BC",
-      "vin": "KM8P5DG16VU223838",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/58c69bab8127.html",
       "condition": "new"
     },
     {
@@ -446,6 +342,94 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Hyundai Elantra Preferred",
+      "vin": "KMHLM4DGXTU298985",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/7c8ee82c76e1.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "new",
+      "price": 27199.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Hybrid N-Line",
+      "vin": "KM8JCDD18TU559309",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/2ccbc0334832.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson Hybrid",
+      "condition": "new",
+      "price": 46599.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Hybrid Ultimate",
+      "vin": "KM8JCDD11TU533540",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/b88eaea6d361.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson Hybrid",
+      "condition": "new",
+      "price": 49849.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Hybrid Ultimate",
+      "vin": "KM8JCDD16TU533842",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/4adf59037276.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson Hybrid",
+      "condition": "new",
+      "price": 49849.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Hybrid Ultimate",
+      "vin": "KM8JCDD14TU533726",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/4ed48dc16752.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson Hybrid",
+      "condition": "new",
+      "price": 49849.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Preferred",
+      "vin": "KM8JCCDE7TU496409",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/e3e63ee23a47.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "new",
+      "price": 40749.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Preferred",
+      "vin": "KM8JCCDE3TU498478",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/ce518acfbca8.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "new",
+      "price": 41749.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Preferred",
+      "vin": "KM8JCCDE7TU498435",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/ea1d6a92d7ce.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "new",
+      "price": 41749.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Toyota Tundra Platinum Hybrid",
       "vin": "5TFNC5DB2TX124417",
       "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/used/a9710b380eaf.html",
@@ -454,6 +438,94 @@
       "model": "Tundra",
       "condition": "used",
       "price": 76490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona Electric Preferred",
+      "vin": "KM8HD3A63VU048678",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/636c323a6884.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "new",
+      "price": 42485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona Preferred",
+      "vin": "KM8HBCAB4VU526965",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/55aaf31a05a3.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "new",
+      "price": 34149.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona Luxury",
+      "vin": "KM8HBCAB9VU532843",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/1bf2559bf724.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "new",
+      "price": 39649.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona Preferred",
+      "vin": "KM8HBCAB5VU534475",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/60f3c64c7206.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "new",
+      "price": 34499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona Luxury",
+      "vin": "KM8HBCAB6VU535196",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/e80b7ce9e3f8.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "new",
+      "price": 39649.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA4VU126698",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/e3e199bd1a95.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 64099.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Santa Fe Hybrid Preferred",
+      "vin": "KM8P3DG10VU219368",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/8c9b027521fa.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "condition": "new",
+      "price": 54159.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Santa Fe Hybrid Ultimate Calligraphy",
+      "vin": "KM8P5DG16VU223838",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-hyundai-mirror/new/58c69bab8127.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "condition": "new",
+      "price": 59999.0,
       "price_currency": "CAD"
     }
   ]
